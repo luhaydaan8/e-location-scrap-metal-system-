@@ -1,0 +1,20 @@
+/* Contracts specific styles that extend globals */
+
+.contracts-page .font-mono {
+  font-family: 'Outfit', monospace;
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 1024px) {
+  .contracts-page .data-table th:nth-child(3),
+  .contracts-page .data-table td:nth-child(3) {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .contracts-page .data-table th:nth-child(5),
+  .contracts-page .data-table td:nth-child(5) {
+    display: none;
+  }
+}
